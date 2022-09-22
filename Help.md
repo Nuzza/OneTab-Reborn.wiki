@@ -31,7 +31,7 @@ If you click the Lock icon, it will prevent you from modifying it. When you rest
 If you click the Star icon, it will pin that tab group to the top of your list of tab groups. If you have multiple starred tab groups, they will appear in the order that you set them as starred.
 
 ## Keyboard shortcuts
-You can configure keyboard shortcuts for activating OneTab. By default, you can display OneTab through `Alt + Shift + 1`, however, you can change this in your browser's [extension shortcut settings](chrome://extensions/shortcuts).
+You can configure keyboard shortcuts for activating OneTab. By default, you can display OneTab through `Alt + Shift + 1`, however, you can change this in your browser's extension shortcut settings (chrome://extensions/shortcuts).
 
 ## Configuring OneTab
 To configure OneTab settings, click the `Settings` button at the top right of the main OneTab page. From here, you can set your preferences for pinned tabs, choosing which window to restore tabs to, start-up preferences and for handling of duplicate tabs.
