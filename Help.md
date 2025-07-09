@@ -6,7 +6,7 @@ When your tabs are in the OneTab list, you will save up to 95% of memory because
 ![Basic functionality](https://github.com/user-attachments/assets/2ff88c55-fd2f-404e-9df2-b1f690969b45)
 
 ## The OneTab right click menu
-Open this menu by right-clicking inside any web page or the OneTab icon in the extensions menu.
+Open this menu by right-clicking inside any web page or the OneTab icon in the extensions' menu.
 
 You can now send just the current tab to OneTab. If you right-click on a web link, you will see an option to send that web link directly to OneTab without having to open the link first.
 
@@ -36,7 +36,7 @@ You can configure keyboard shortcuts for activating OneTab. By default, you can 
 ![Keyboard shortcuts](https://github.com/user-attachments/assets/d3a1eddd-dd24-4cc5-8aa9-b2f9ea533128)
 
 ## Configuring OneTab
-To configure OneTab settings, click the `Settings` button at the top right of the main OneTab page. From here, you can set your preferences for pinned tabs, choosing which window to restore tabs to, start-up preferences and for handling of duplicate tabs.
+To configure OneTab settings, click the `Settings` button at the top left of the main OneTab page. From here, you can set your preferences for pinned tabs, choosing which window to restore tabs to, start-up preferences and for handling of duplicate tabs.
 
 ![Configuring OneTab](https://github.com/user-attachments/assets/ce1492cd-7ca5-4536-aee1-600641e1f8fe)
 
