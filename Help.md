@@ -101,7 +101,7 @@ Duplicates:
 
 ### Extension shortcuts (browser shortcuts page)
 
-<img alt="extension shortcut page" src="https://github.com/user-attachments/assets/3b79d5ae-afbd-4295-8681-4212e846a9ef" />
+<img alt="extension shortcut page" src="https://github.com/user-attachments/assets/9ea46d08-2df4-4500-a1cd-ef785668da7a" />
 
 - Activate the extension → same as left-clicking the extension icon.
 - Display OneTab → open the main page.
