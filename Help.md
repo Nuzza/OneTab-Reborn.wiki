@@ -64,18 +64,18 @@ Tab-level actions:
 <img alt="settings page" src="https://github.com/user-attachments/assets/4aeb6aea-32e0-46d0-86f8-2d8f72bf2051" />
 
 Restore destination (when a group is restored):
-- Always the current window.
+- Always the current window (default).
 - Always a new window.
 - New window, unless OneTab is the only tab in the current window.
 
 Pinned tabs:
-- Don't send pinned tabs to OneTab.
+- Don't send pinned tabs to OneTab (default).
   - You can still manually send a pinned tab using the page right-click menu → Send only this tab to OneTab.
 - Allow pinned tabs to be sent to OneTab.
   - OneTab remembers the pinned state when restoring.
 
 Startup:
-- Do not open OneTab automatically (open manually via right-click → Display OneTab).
+- Do not open OneTab automatically (default) (open manually via right-click → Display OneTab).
 - Display OneTab on the first browser start.
 
 Restore behaviour:
@@ -83,7 +83,7 @@ Restore behaviour:
 - Keep in OneTab → restored tabs remain in OneTab. Manually delete entries with the X icon or the Delete All button.
 
 Duplicates:
-- Allow duplicates.
+- Allow duplicates (default).
 - Silently reject duplicates → if a URL already exists in OneTab, it won't be added when sending multiple tabs; sending a single specific tab via the right-click menu will still allow duplicates.
 
 ---
