@@ -1,5 +1,3 @@
-# Help
-
 ### Context menu (browser toolbar)
 
 <img alt="browser toolbar context menu" src="https://github.com/user-attachments/assets/eae5298c-3c8c-4ebd-beb2-9f5464d8a7b1" />
