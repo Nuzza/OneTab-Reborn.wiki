@@ -1,51 +1,114 @@
-## Basic functionality
-Whenever you find yourself with too many tabs, click the OneTab icon to convert all of your tabs into a list. When you need to access the tabs again, you can either restore them individually or all at once.
+# Help
 
-When your tabs are in the OneTab list, you will save up to 95% of memory because you will have reduced the number of open tabs.
+### Context menu (browser toolbar)
 
-![Basic functionality](https://github.com/user-attachments/assets/2ff88c55-fd2f-404e-9df2-b1f690969b45)
+<img alt="browser toolbar context menu" src="https://github.com/user-attachments/assets/eae5298c-3c8c-4ebd-beb2-9f5464d8a7b1" />
 
-## The OneTab right click menu
-Open this menu by right-clicking inside any web page or the OneTab icon in the extensions' menu.
+- Left-click the extension icon → pull (save and close) all tabs in the current window.
+- Right-click the extension icon to open a menu:
+  - Display OneTab → open the extension's main page.
+  - Send all tabs to OneTab → same as left-clicking the extension icon.
+  - Send only this tab to OneTab → send the active tab and insert it at the top of the newest tab group.
+  - Send all tabs except this tab to OneTab → send every tab in the window except the active one.
+  - Send tabs on the left to OneTab → send tabs left of the active tab.
+  - Send tabs on the right to OneTab → send tabs right of the active tab.
+  - Send all tabs from all windows to OneTab → pull every tab from every window (same as 'Pull all tabs').
+  - Exclude this website from OneTab → prevent the current site from being saved and closed by OneTab (does not block sending a single tab via the right-click menu option 'Send only this tab').
+  - Named tab groups (submenu) → lists all named groups and offers the same send/display options targeted at the chosen named group (visible only when named groups exist).
 
-You can now send just the current tab to OneTab. If you right-click on a web link, you will see an option to send that web link directly to OneTab without having to open the link first.
+---
 
-You can click the `exclude 'website name' from OneTab` button to prevent tabs from the current website from being sent to OneTab (this does not apply if you specifically use the right click menu to send just one specific tab to OneTab).
+### Context menu (web pages)
 
-![The OneTab right click menu](https://github.com/user-attachments/assets/8f2cb5e1-b853-4f60-94c7-b710d8229cfb)
+<img alt="web page link context menu" src="https://github.com/user-attachments/assets/ac7c603b-8f7f-4903-9ec1-1738b67d9dc0" />
 
-## Named tab groups
-For a quick way to name a tab group, click the text that says, e.g. `21 tabs`. This will display an input field where you can give your tab group a name.
+- Right-click a non-link → shows the same options as right-clicking the extension icon.
+- Right-click a link → shows the same extension options plus the following:
+  - Send this web link to OneTab → save the link as a new tab group.
 
-![Named tab groups](https://github.com/user-attachments/assets/ea13f220-ae1e-4f33-8929-b19fa2fa73e3)
+---
 
-After you name a tab group, you can use the OneTab right click menu to send tabs directly to named tab groups.
+### Main page (All saved tabs)
+Header buttons:
 
-![Named tab groups2](https://github.com/user-attachments/assets/fdb72c17-9439-4871-8aef-459a8d3ced42)
+<img alt="main page header buttons" src="https://github.com/user-attachments/assets/ec9dd8d3-3f3f-4677-9834-c641632cdf5b" />
 
-## Starred and locked tab groups
-If you click the Lock icon, it will prevent you from modifying it. When you restore any tabs from this tab group, they will remain in your OneTab list instead of being removed.
+- Pull all tabs → pull all tabs from all windows.
+- Share → create a shared page on the OneTab servers containing all saved tabs.
+- Settings → open the settings page in a new tab.
+- Export / Import → open the import/export page in a new tab.
+- About / Feedback → open the OneTab Reborn GitHub repository.
 
-If you click the Star icon, it will pin that tab group to the top of your list of tab groups. If you have multiple starred tab groups, they will appear in the order that you set them as starred.
+Tab group actions:
 
-![Starred and locked tab groups](https://github.com/user-attachments/assets/2fc34a42-d7e1-456a-b728-a0b55fda87d7)
+<img alt="main page tab group buttons" src="https://github.com/user-attachments/assets/8d791c24-9754-4056-9dde-d100db48153f" />
 
-## Keyboard shortcuts
-You can configure keyboard shortcuts for activating OneTab. By default, you can display OneTab through `Alt + Shift + 1`, however, you can change this in your browser's extension shortcut settings (chrome://extensions/shortcuts).
+- Open icon → open all tabs from the group in the current window and delete the group (deleting is prevented while locked).
+- Delete icon → shows confirmation and deletes the group (deleting is disabled, and an alternative message is displayed while locked).
+- Share icon → share just that group (same method as page share).
+- Rename icon → show a text box to set the group name (also triggered by left-clicking the tab-count or group name).
+- Lock icon → opening actions will not remove them from the group, deleting actions are disabled, and tabs cannot be rearranged while locked.
+- Star icon → pin the group to the top; multiple starred groups appear in the order starred.
+- Help icon → open the GitHub help page in a new tab.
 
-![Keyboard shortcuts](https://github.com/user-attachments/assets/d3a1eddd-dd24-4cc5-8aa9-b2f9ea533128)
+Tab-level actions:
 
-## Configuring OneTab
-To configure OneTab settings, click the `Settings` button at the top left of the main OneTab page. From here, you can set your preferences for pinned tabs, choosing which window to restore tabs to, start-up preferences and for handling of duplicate tabs.
+<img alt="main page tab" src="https://github.com/user-attachments/assets/59f9915d-c270-43c9-a8fb-293c62b72fcb" />
 
-![Configuring OneTab](https://github.com/user-attachments/assets/ce1492cd-7ca5-4536-aee1-600641e1f8fe)
+- Left-click a tab → open the tab and remove it from the group (deleting is prevented while locked).
+- Left-click and drag a tab → reorder within the group or move to another group; dropping on a tab inserts it above (dragging is disabled while locked).
+- Hover over a tab → shows a delete icon to remove that tab from the group (delete icon is hidden while locked).
 
-## Drag and drop re-ordering
-You can drag and drop tabs in your OneTab list to reorder them.
+---
 
-![Drag and drop re-ordering](https://github.com/user-attachments/assets/3fa33c70-2f47-459b-a23b-70fa45451701)
+### Settings page
 
-## Data safety
-You will not lose your saved tabs when closing OneTab, exiting your browser, or by restarting your computer. When you reopen OneTab, your saved tabs will be as you left them.
+<img alt="settings page" src="https://github.com/user-attachments/assets/4aeb6aea-32e0-46d0-86f8-2d8f72bf2051" />
 
-**Note: Your tabs will NOT be saved when updating OneTab, please make sure you back up your tabs via Export or you may risk losing all your tabs.**
+Restore destination (when a group is restored):
+- Always the current window.
+- Always a new window.
+- New window, unless OneTab is the only tab in the current window.
+
+Pinned tabs:
+- Don't send pinned tabs to OneTab.
+  - You can still manually send a pinned tab using the page right-click menu → Send only this tab to OneTab.
+- Allow pinned tabs to be sent to OneTab.
+  - OneTab remembers the pinned state when restoring.
+
+Startup:
+- Do not open OneTab automatically (open manually via right-click → Display OneTab).
+- Display OneTab on the first browser start.
+
+Restore behaviour:
+- Open and remove from OneTab (default) → restored tabs are removed from your OneTab list. Use Ctrl/Cmd/Shift while restoring to keep them. Locked groups won't remove tabs until unlocked.
+- Keep in OneTab → restored tabs remain in OneTab. Manually delete entries with the X icon or the Delete All button.
+
+Duplicates:
+- Allow duplicates.
+- Silently reject duplicates → if a URL already exists in OneTab, it won't be added when sending multiple tabs; sending a single specific tab via the right-click menu will still allow duplicates.
+
+---
+
+### Import / Export page
+
+<img alt="import and export page" src="https://github.com/user-attachments/assets/70fdfaa5-ff8c-49f3-b41f-83e06ed3d282" />
+
+- Import → paste URLs into the textbox and left-click Import → a new tab group is created for each line (URLs separated by spaces/new lines).
+- Export → textbox shows a list of all URLs currently saved in OneTab.
+
+---
+
+### Extension shortcuts (browser shortcuts page)
+
+<img alt="extension shortcut page" src="https://github.com/user-attachments/assets/3b79d5ae-afbd-4295-8681-4212e846a9ef" />
+
+- Activate the extension → same as left-clicking the extension icon.
+- Display OneTab → open the main page.
+- Send the current tab to OneTab → same as 'Send only this tab to OneTab.'
+
+---
+
+### Data safety
+- Saved tabs will persist across browser closes and computer restarts.
+- **Important: Updating the extension resets OneTab Reborn and will remove all saved tabs. Export or back up your tabs before updating to avoid data loss.**
